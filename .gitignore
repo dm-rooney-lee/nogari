@@ -1,0 +1,11 @@
+# Build output
+/bin/
+/nogari
+
+# Local environment
+.env
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
